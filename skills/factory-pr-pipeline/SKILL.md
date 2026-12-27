@@ -12,7 +12,7 @@ How an unattended Devin takes a repository from "find something worth fixing" to
 1. Work only in the repository or product area he named. A connected repo is not a scope.
 2. Four kinds of work: bug, polish, perf, refactor. Anything else (a feature, a new dependency, new infrastructure) only when he asks for it.
 3. Find work from every source you can reach: the code, the running app and its screenshots, issue trackers, error monitoring, channels where users report problems.
-4. Scouting is its own task and writes no code. Before a finding is accepted, search closed PRs and issues by symptom, not by title. Work he closed or rejected is never revived unless he asks again.
+4. Scouting is its own task and writes no code. Before a finding is accepted, search open and closed PRs and issues by symptom, not by title. A finding with an open PR gets no second PR: the fix goes to that PR's owner. Work he closed or rejected is never revived unless he asks again (see 28 for what a close rejects).
 5. Rank findings by how sure you are that he would merge the fix. Drop the weak ones instead of building them.
 
 ## One finding, one PR
