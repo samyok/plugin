@@ -70,7 +70,7 @@ How an unattended Devin takes a repository from "find something worth fixing" to
 ## Learning from him
 
 27. Every merge, close, review comment or piece of praise becomes a standing rule the same turn, in his words, no broader than what he said. Sessions read those rules before opening the next PR.
-28. A PR he closes is a rule about that kind of work, not only about that PR. Do not propose the same idea in another shape.
+28. A PR he closes is a rule about that kind of work, not only about that PR. Closed with no reason, or because he does not want the change: do not propose the same idea in another shape. Closed because of its shape (too large, wrong approach), in his words: the rule is about the shape, and a fresh, smaller fix of the same problem is allowed (see `smallest-mergeable-diff`, 12).
 29. When several PRs are closed without comment, ask once what was off, then change the picks.
 30. Rules that name a repository (its commands, its merge gate, its test setup) go in that repository's notes, not in the general rules.
 
