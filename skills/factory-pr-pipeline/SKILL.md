@@ -31,7 +31,7 @@ How an unattended Devin takes a repository from "find something worth fixing" to
 
 | Category | The description shows |
 |---|---|
-| bug | The reproduction, a test that fails before the fix and passes after, and why this is the root cause and not a symptom |
+| bug | The reproduction, a regression test that fails before the fix and passes after, and why this is the root cause and not a symptom. Where `cut-low-value-tests` allows no test (a UI-only fix), the before/after capture of the reproduction is the proof |
 | polish | Real end-to-end screenshots or recordings, before on the left and after on the right, pristine (see `show-me-the-ui`) |
 | perf | A before/after benchmark table, how it was measured, and that nothing else got slower |
 | refactor | The same behavior before and after: the same run, output or screen on both sides |
