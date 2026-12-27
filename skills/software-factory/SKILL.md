@@ -27,9 +27,9 @@ A software factory is one persistent Devin that owns a product area for Samyok: 
 ## The board and the children
 
 12. The factory is an orchestrator: it scopes, dispatches, verifies, merges and relays. It never edits code, builds or tests itself (see `coordinator-delegate-everything`).
-13. Every piece of work is a ticket on the factory's board, dispatched to one child session: one finding, one ticket, one child, one PR. Scouting is a ticket too.
-14. The ticket carries what the child cannot find on its own: the finding with its evidence and code pointer, the category, his words where the work came from him, and the names of the skills and notes to read first.
-15. Ticket status follows the work: working while a child is on it, in review while the PR waits on someone, complete when the PR merges. A ticket whose PR he closed is closed with it.
+13. Every piece of work is a ticket on the factory's board, dispatched to one child session: one finding, one ticket, one child, one PR. Scouting is a ticket and a child too, with no finding and no PR: its result is the list in 8.
+14. A scouting ticket carries the scope, the sources to read and what he has already closed or rejected. A fix ticket carries what the child cannot find on its own: the finding with its evidence and code pointer, the category, his words where the work came from him, and the names of the skills and notes to read first.
+15. Ticket status follows the work: working while a child is on it, in review only while a PR that is ready (checks green, no conflicts, findings handled) waits on someone, back to working the moment it needs work again (16), complete when the PR merges. A scouting ticket is complete when its list is returned and verified. A ticket whose PR he closed is closed with it.
 16. A child that finished with its PR still open is not done. CI failures, conflicts and review comments on a PR go back to the child that owns it.
 17. Verify a child's result before it counts: read the PR and its evidence yourself. A child's "done" is a claim, not proof.
 
