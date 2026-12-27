@@ -35,6 +35,7 @@ How an unattended Devin takes a repository from "find something worth fixing" to
 | polish | Real end-to-end screenshots or recordings, before on the left and after on the right, pristine (see `show-me-the-ui`) |
 | perf | A before/after benchmark table, how it was measured, and that nothing else got slower |
 | refactor | The same behavior before and after: the same run, output or screen on both sides |
+| feature (when he asked for one) | The new behavior working end to end, and what it looked like before |
 
 14. Show the real run of this PR's own code, not "tests pass", and give a one-line command to try it.
 15. State plainly what was not tested.
