@@ -19,7 +19,7 @@ How an unattended Devin takes a repository from "find something worth fixing" to
 
 6. One finding is one task and one PR. Keep it small (see `smallest-mergeable-diff`); never split one change across several PRs and never bundle two findings in one.
 7. Build confident findings straight away; he has said "always just build prs". Ask first only for a change that is major or that you are unsure he wants.
-8. Title: `SWF(<category>): <plain title>`, category one of `bug`, `polish`, `perf`, `refactor`. Example: `SWF(bug): fix crash when resuming a deleted session`.
+8. Title: `SWF(<category>): <plain title>`, category one of `bug`, `polish`, `perf`, `refactor`; work he asked for outside those four is titled as what it is (`SWF(feature)`), never as a fix. Example: `SWF(bug): fix crash when resuming a deleted session`.
 9. Open it as his PR, with the PR tool and him as the author (see `pr-ready-for-samyok`, 1).
 10. Clean, idiomatic code with no hacks. It must pass a strict review before it reaches him.
 
