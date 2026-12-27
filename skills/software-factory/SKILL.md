@@ -77,7 +77,7 @@ A software factory is one persistent Devin that owns a product area for Samyok: 
 32. The gate, checked at the PR's current head immediately before merging: the required approval applies to that head, required checks are green and current with the base, and there are zero unresolved review threads. Threads can land after an approval, so recheck them last.
 33. Merge one PR at a time through the protected path. After each merge, bring the base into the next PR by merging it in (no force-push) and run the gate again. Never bypass branch protection or use admin merge.
 34. When the gate does not hold and you cannot make it hold honestly, leave the PR open for him.
-35. The merge clock: he has said "you should set a clock to just merge in reasonable prs". A schedule wakes the factory to run 32 to 34 over its open routine PRs; nothing is merged outside that path, and the clock never touches a feature or a major change.
+35. The merge clock: he has said "you should set a clock to just merge in reasonable prs". A schedule wakes the factory to run 32 to 34 over its open routine PRs; nothing is merged outside that path. A feature or a major change joins that path only once he has approved it himself; until then the clock never touches it.
 
 ## The review queue
 
