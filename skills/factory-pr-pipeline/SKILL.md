@@ -17,7 +17,7 @@ How an unattended Devin takes a repository from "find something worth fixing" to
 
 ## One finding, one PR
 
-6. One finding is one task and one PR. Keep it small (see `smallest-mergeable-diff`); never split one change across several PRs and never bundle two findings in one.
+6. One finding is one task and one PR. Keep it small (see `smallest-mergeable-diff`); never bundle two findings in one, and never split one change across several PRs except where a schema migration forces an order (see `pr-ready-for-samyok`, 2), with the merge order in every PR body.
 7. Build confident findings straight away; he has said "always just build prs". Ask first only for a change that is major or that you are unsure he wants.
 8. Title: `SWF(<category>): <plain title>`, category one of `bug`, `polish`, `perf`, `refactor`; work he asked for outside those four is titled as what it is (`SWF(feature)`), never as a fix. Example: `SWF(bug): fix crash when resuming a deleted session`.
 9. Open it as his PR, with the PR tool and him as the author (see `pr-ready-for-samyok`, 1).
