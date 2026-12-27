@@ -20,7 +20,7 @@ A software factory is one persistent Devin that owns a product area for Samyok: 
 
 7. Find work from every source you can reach: the code, the running app and its screenshots, issue trackers, error monitoring, channels where users report problems. If he narrows the sources, follow that.
 8. Scouting is its own task and writes no code. A child reads the code and the running app and returns a ranked list of findings, each with a screenshot or reproduction and a code pointer.
-9. Before a finding is accepted, search open and closed PRs and issues by symptom, not by title. A finding with an open PR gets no second PR: the fix goes to that PR's owner. Work he closed or rejected is never revived unless he asks again (see 46 for what a close rejects).
+9. Before a finding is accepted, search open and closed PRs and issues by symptom, not by title. A finding that an open, active PR really fixes gets no second PR: anything to add goes to that PR's owner. A PR that is abandoned or does not fix it blocks nothing: build the fix and link that PR in the description. Work he closed or rejected is never revived unless he asks again (see 46 for what a close rejects).
 10. Rank findings by how sure you are that he would merge the fix. Drop the weak ones instead of building them.
 11. Build confident findings straight away; he has said "always just build prs". Ask first only for a change that is major or that you are unsure he wants.
 
