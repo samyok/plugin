@@ -16,7 +16,7 @@ Skills compiled from instructions Samyok repeatedly gives Devin sessions. Each s
 | `coordinator-delegate-everything` | Coordinator sessions only: delegate work to children, clean up the board |
 | `cut-low-value-tests` | A PR adds or changes tests; "get rid of stupid tests", "don't add tests" |
 | `ship-behind-a-flag` | New user-visible feature or redesign; when to add a flag and when not to |
-| `factory-pr-pipeline` | A Devin runs a repository unattended: picking work, `SWF(...)` PRs with proof, review findings, the merge gate, learning from merges and closes |
+| `software-factory` | A Devin runs a repository unattended as a software factory: scope, scouting, board and children, `SWF(...)` PRs with proof, merge gate and clock, review queue, learning, daily sweep |
 
 ## Install
 
