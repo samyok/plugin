@@ -37,7 +37,7 @@ A software factory is one persistent Devin that owns a product area for Samyok: 
 
 18. Keep the PR small (see `smallest-mergeable-diff`); never bundle two findings in one, and never split one fix across several PRs. The only splits are the ones his other rules already call for, with the merge order in every PR body: a schema migration that forces an order (see `pr-ready-for-samyok`, 2), and a feature he asked for that rolls out behind a flag in small PRs (see `ship-behind-a-flag`, 1).
 19. Title: `SWF(<category>): <plain title>`, category one of `bug`, `polish`, `perf`, `refactor`; work he asked for outside those four is titled as what it is (`SWF(feature)`), never as a fix. Example: `SWF(bug): fix crash when resuming a deleted session`.
-20. Open it as his PR, with the PR tool and him as the author (see `pr-ready-for-samyok`, 1).
+20. Open it as his PR, with the PR tool and him as the author (see `pr-ready-for-samyok`, 1), unless he chose otherwise for this scope (4).
 21. Clean, idiomatic code with no hacks. It must pass a strict review before it reaches him.
 22. No PR is started on top of another open factory PR unless 18 allows the stack: each one branches from the base and merges on its own.
 
