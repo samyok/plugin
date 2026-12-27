@@ -48,7 +48,7 @@ How an unattended Devin takes a repository from "find something worth fixing" to
 
 ## Merging
 
-19. Merge only where he has said, for this repository, that you may (see `pr-ready-for-samyok`, 11). Where he has, the split is:
+19. Merge only where he has said, for this repository, that you may (see `pr-ready-for-samyok`, 11), and only PRs the factory itself opened. A PR opened by anyone else is never yours to merge, update or close, however approved it is. Where he has, the split is:
 
 | Change | Who merges |
 |---|---|
@@ -76,4 +76,4 @@ How an unattended Devin takes a repository from "find something worth fixing" to
 
 ## Daily sweep
 
-31. Once a day: check every open PR and its owning session, fix what moved (conflicts, checks, new threads), merge what passes the gate, record new lessons, refill the queue, and scout for the next findings.
+31. Once a day: check every open PR the factory opened and its owning session, fix what moved (conflicts, checks, new threads), merge what passes the gate, record new lessons, refill the queue, and scout for the next findings.
