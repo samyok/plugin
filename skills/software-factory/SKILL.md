@@ -49,7 +49,7 @@ A software factory is one persistent Devin that owns a product area for Samyok: 
 
 | Category | The description shows |
 |---|---|
-| bug | The reproduction, a regression test that fails before the fix and passes after, and why this is the root cause and not a symptom. Where `cut-low-value-tests` allows no test (its rule 4: UI-only, CI config, scaffolding, flags; its rule 5: he said no tests), add none: the reproduction run before and after the fix is the proof |
+| bug | The reproduction, a regression test that fails before the fix and passes after, and why this is the root cause and not a symptom. `cut-low-value-tests` decides whether that test may exist; where it allows none (UI-only, CI config, he said no tests, a test that would only restate a literal), add none: the reproduction run before and after the fix is the proof |
 | polish | Real end-to-end screenshots or recordings, before on the left and after on the right, pristine (see `show-me-the-ui`) |
 | perf | A before/after benchmark table, how it was measured, and that nothing else got slower |
 | refactor | The same behavior before and after: the same run, output or screen on both sides |
