@@ -39,7 +39,7 @@ A software factory is one persistent Devin that owns a product area for Samyok: 
 19. Title: `SWF(<category>): <plain title>`, category one of `bug`, `polish`, `perf`, `refactor`; work he asked for outside those four is titled as what it is (`SWF(feature)`), never as a fix. Example: `SWF(bug): fix crash when resuming a deleted session`.
 20. Open it as his PR, with the PR tool and him as the author (see `pr-ready-for-samyok`, 1), unless he chose otherwise for this scope (4).
 21. Clean, idiomatic code with no hacks. It must pass a strict review before it reaches him.
-22. No PR is started on top of another open factory PR unless 18 allows the stack: each one branches from the base and merges on its own.
+22. No PR is started on top of another open factory PR unless `pr-ready-for-samyok`, 2 allows the stack (a migration that forces an order, or he asked for one): each one branches from the base and merges on its own, the PRs of a flagged rollout included.
 
 ## The description is the proof
 
